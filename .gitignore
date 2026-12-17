@@ -1,0 +1,24 @@
+# Secrets / environment
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.cer
+credentials*.json
+
+# Database backups and data files (never publish real data)
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.bacpac
+*.dump
+
+# SSMS / editor / OS
+*.suo
+*.user
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
